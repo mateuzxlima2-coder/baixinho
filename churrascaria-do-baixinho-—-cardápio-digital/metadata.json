@@ -1,0 +1,6 @@
+{
+  "name": "Churrascaria do Baixinho — Cardápio Digital",
+  "description": "Cardápio digital oficial da Churrascaria do Baixinho em Pinheiros - ES. Rodízio na brasa, Picanha na Chapa, Pratos Comerciais e Pratos Feitos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
